@@ -1,0 +1,33 @@
+{
+  "incident_id": "36a8f89cf6",
+  "records": [
+    {
+      "id": "fb-097e5a9723",
+      "ts": 1795957676.6822443,
+      "verdict": "correct",
+      "submitter": "oncall-eve",
+      "rating": 5,
+      "correct_root_cause": null,
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "Leak in v{ver} of the request-context middleware",
+      "agent_confidence": 0.73,
+      "prompt_shas_seen": {
+        "log-detective": "31d7af44",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "9a4e2b73",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1795957676.6822891,
+  "alert": {
+    "service": "ad-bidder",
+    "severity": "SEV-1",
+    "description": "memory usage 98% on auth-service -- OOM kill predicted in 29m",
+    "started_at": "2026-11-29T02:45:51.655473+00:00"
+  }
+}

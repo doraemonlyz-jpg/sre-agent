@@ -1,0 +1,35 @@
+{
+  "incident_id": "bc56ccede0",
+  "records": [
+    {
+      "id": "fb-20d63ace69",
+      "ts": 1795957676.672017,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-dave",
+      "rating": 4,
+      "correct_root_cause": "actually a downstream notification-fanout timeout, not price-cache",
+      "correct_remediation": "restart the sidecar, not the main container",
+      "free_text": null,
+      "agent_root_cause": "no actionable signal found",
+      "agent_confidence": null,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "6ec88011",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": [
+        "false-positive"
+      ]
+    }
+  ],
+  "updated_at": 1795957676.6720648,
+  "alert": {
+    "service": "price-cache",
+    "severity": "SEV-2",
+    "description": "noisy probe alert: p99 748ms briefly, recovered in 25s",
+    "started_at": "2026-11-26T10:28:05.328387+00:00"
+  }
+}
