@@ -1,0 +1,33 @@
+{
+  "incident_id": "c6d0c81140",
+  "records": [
+    {
+      "id": "fb-ba69b6e054",
+      "ts": 1795946802.614144,
+      "verdict": "incorrect",
+      "submitter": "oncall-dave",
+      "rating": null,
+      "correct_root_cause": "actually a downstream order-pipeline timeout, not image-thumbnail",
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "{svc} health-check failure cascade",
+      "agent_confidence": 0.86,
+      "prompt_shas_seen": {
+        "log-detective": "31d7af44",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1795946802.6142,
+  "alert": {
+    "service": "image-thumbnail",
+    "severity": "SEV-1",
+    "description": "downstream service payments-gateway returning 502 -- error budget burning at 14x",
+    "started_at": "2026-11-24T08:33:13.032556+00:00"
+  }
+}

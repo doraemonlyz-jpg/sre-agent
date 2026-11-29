@@ -1,0 +1,33 @@
+{
+  "incident_id": "7e47eec5d8",
+  "records": [
+    {
+      "id": "fb-50965936b7",
+      "ts": 1795946802.3339767,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-dave",
+      "rating": 4,
+      "correct_root_cause": "queue head-of-line blocking in cdn-router, not what the agent said",
+      "correct_remediation": "disable feature flag svc.cdn-router.new_path",
+      "free_text": null,
+      "agent_root_cause": "{svc} health-check failure cascade",
+      "agent_confidence": 0.82,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1795946802.3340352,
+  "alert": {
+    "service": "cdn-router",
+    "severity": "SEV-4",
+    "description": "downstream service session-store returning 502 -- error budget burning at 3x",
+    "started_at": "2026-11-27T16:09:19.847621+00:00"
+  }
+}
