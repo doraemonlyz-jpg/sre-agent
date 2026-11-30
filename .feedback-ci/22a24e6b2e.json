@@ -1,0 +1,33 @@
+{
+  "incident_id": "22a24e6b2e",
+  "records": [
+    {
+      "id": "fb-3ff9082228",
+      "ts": 1796060332.4459932,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-carol",
+      "rating": 4,
+      "correct_root_cause": "actually a downstream recommend-feed timeout, not promo-engine",
+      "correct_remediation": "increase promo-engine concurrency limit to 2x and re-rate-limit upstream",
+      "free_text": null,
+      "agent_root_cause": "Leak in v{ver} of the request-context middleware",
+      "agent_confidence": 0.97,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796060332.4460478,
+  "alert": {
+    "service": "promo-engine",
+    "severity": "SEV-1",
+    "description": "p99 latency 2162ms spiking on /checkout, error rate 7%",
+    "started_at": "2026-11-26T07:00:51.485363+00:00"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "incident_id": "22d59f170c",
+  "records": [
+    {
+      "id": "fb-c5b4ec541e",
+      "ts": 1796060332.3972344,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-bob",
+      "rating": null,
+      "correct_root_cause": "actually a downstream checkout-api timeout, not comment-svc",
+      "correct_remediation": "page the live-stream-edge oncall; the real ownership is downstream",
+      "free_text": null,
+      "agent_root_cause": "Redis connection pool exhaustion under load",
+      "agent_confidence": 0.7,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "6ec88011",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796060332.3972816,
+  "alert": {
+    "service": "comment-svc",
+    "severity": "SEV-3",
+    "description": "p99 latency 1616ms spiking on /checkout, error rate 3%",
+    "started_at": "2026-11-27T20:32:46.477301+00:00"
+  }
+}

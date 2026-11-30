@@ -1,0 +1,35 @@
+{
+  "incident_id": "68cb3e1ac4",
+  "records": [
+    {
+      "id": "fb-334de3b6b5",
+      "ts": 1796060332.50836,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-alice",
+      "rating": 4,
+      "correct_root_cause": "queue head-of-line blocking in cdn-router, not what the agent said",
+      "correct_remediation": "no-op; this is a known flaky synthetic monitor",
+      "free_text": null,
+      "agent_root_cause": "no actionable signal found",
+      "agent_confidence": null,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": [
+        "false-positive"
+      ]
+    }
+  ],
+  "updated_at": 1796060332.5084076,
+  "alert": {
+    "service": "cdn-router",
+    "severity": "SEV-2",
+    "description": "p99 latency 3594ms spiking on /checkout, error rate 7%",
+    "started_at": "2026-11-26T03:27:58.617695+00:00"
+  }
+}

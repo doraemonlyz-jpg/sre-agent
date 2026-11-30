@@ -1,0 +1,33 @@
+{
+  "incident_id": "71dfc1598d",
+  "records": [
+    {
+      "id": "fb-c48f1aca85",
+      "ts": 1796060332.3267014,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-eve",
+      "rating": 4,
+      "correct_root_cause": "feature flag flipped to 100% an hour earlier; not a deploy regression",
+      "correct_remediation": "restart the sidecar, not the main container",
+      "free_text": null,
+      "agent_root_cause": "{svc} health-check failure cascade",
+      "agent_confidence": 0.74,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "9a4e2b73",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796060332.3267617,
+  "alert": {
+    "service": "inventory-sync",
+    "severity": "SEV-1",
+    "description": "downstream service recommend-feed returning 502 -- error budget burning at 18x",
+    "started_at": "2026-11-25T08:02:54.462248+00:00"
+  }
+}
