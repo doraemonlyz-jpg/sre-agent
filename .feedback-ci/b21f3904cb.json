@@ -1,0 +1,33 @@
+{
+  "incident_id": "b21f3904cb",
+  "records": [
+    {
+      "id": "fb-fcd93d8090",
+      "ts": 1796037818.0334454,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-eve",
+      "rating": null,
+      "correct_root_cause": "shared-tenant noisy-neighbor: kafka topic for cdn-router was filling our partition",
+      "correct_remediation": "increase ad-bidder concurrency limit to 2x and re-rate-limit upstream",
+      "free_text": null,
+      "agent_root_cause": "{svc} health-check failure cascade",
+      "agent_confidence": 0.55,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "6ec88011",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "9a4e2b73",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796037818.0335026,
+  "alert": {
+    "service": "ad-bidder",
+    "severity": "SEV-4",
+    "description": "downstream service ad-bidder returning 502 -- error budget burning at 17x",
+    "started_at": "2026-11-23T12:24:09.221274+00:00"
+  }
+}

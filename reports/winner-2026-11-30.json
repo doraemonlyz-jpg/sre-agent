@@ -1,0 +1,176 @@
+{
+  "generated_at_ms": 1796037818177,
+  "alpha": 0.05,
+  "min_per_group": 50,
+  "min_delta_pp": 3.0,
+  "decisions": [
+    {
+      "agent": "deploy-historian",
+      "verdict": "hold",
+      "reason": "only one prompt variant has feedback -- A/B not running",
+      "winner_sha": "c4d3c986",
+      "runner_up_sha": null,
+      "delta_pp": 0.0,
+      "p_value": 1.0,
+      "z_stat": 0.0,
+      "groups": [
+        {
+          "agent": "deploy-historian",
+          "prompt_sha": "c4d3c986",
+          "n": 2259,
+          "positives": 1669,
+          "rate": 0.7388224878264719,
+          "ci_low": 0.7203129860357235,
+          "ci_high": 0.7565210972690911
+        }
+      ],
+      "baseline_sha": null
+    },
+    {
+      "agent": "hypothesis-gen",
+      "verdict": "promote",
+      "reason": "variant 9a4e2b73 beats 0c8f14d5 by +7.3pp at p=0.000 (n=624 vs 1635)",
+      "winner_sha": "9a4e2b73",
+      "runner_up_sha": "0c8f14d5",
+      "delta_pp": 7.301223241590216,
+      "p_value": 0.0004120483836254074,
+      "z_stat": 3.532244375282615,
+      "groups": [
+        {
+          "agent": "hypothesis-gen",
+          "prompt_sha": "9a4e2b73",
+          "n": 624,
+          "positives": 494,
+          "rate": 0.7916666666666666,
+          "ci_low": 0.7580645508561873,
+          "ci_high": 0.8216995170233542
+        },
+        {
+          "agent": "hypothesis-gen",
+          "prompt_sha": "0c8f14d5",
+          "n": 1635,
+          "positives": 1175,
+          "rate": 0.7186544342507645,
+          "ci_low": 0.6963653914567794,
+          "ci_high": 0.7399183836194695
+        }
+      ],
+      "baseline_sha": "0c8f14d5"
+    },
+    {
+      "agent": "log-detective",
+      "verdict": "hold",
+      "reason": "point-estimate delta +1.4pp below min_delta_pp 3.0pp",
+      "winner_sha": "31d7af44",
+      "runner_up_sha": "09c3b1aa",
+      "delta_pp": 1.4449173451764108,
+      "p_value": 0.49488488253124885,
+      "z_stat": 0.6825600546101492,
+      "groups": [
+        {
+          "agent": "log-detective",
+          "prompt_sha": "31d7af44",
+          "n": 579,
+          "positives": 434,
+          "rate": 0.7495682210708118,
+          "ci_low": 0.7127100794408533,
+          "ci_high": 0.7831364764673042
+        },
+        {
+          "agent": "log-detective",
+          "prompt_sha": "09c3b1aa",
+          "n": 1680,
+          "positives": 1235,
+          "rate": 0.7351190476190477,
+          "ci_low": 0.7134987687778758,
+          "ci_high": 0.7556665018746607
+        }
+      ],
+      "baseline_sha": null
+    },
+    {
+      "agent": "metrics-analyst",
+      "verdict": "promote",
+      "reason": "variant 6ec88011 beats 7f2d4e10 by +5.7pp at p=0.006 (n=610 vs 1649)",
+      "winner_sha": "6ec88011",
+      "runner_up_sha": "7f2d4e10",
+      "delta_pp": 5.685909990157967,
+      "p_value": 0.00630732651402055,
+      "z_stat": 2.7313613962730514,
+      "groups": [
+        {
+          "agent": "metrics-analyst",
+          "prompt_sha": "6ec88011",
+          "n": 610,
+          "positives": 476,
+          "rate": 0.780327868852459,
+          "ci_low": 0.7457733274218665,
+          "ci_high": 0.8113736629417712
+        },
+        {
+          "agent": "metrics-analyst",
+          "prompt_sha": "7f2d4e10",
+          "n": 1649,
+          "positives": 1193,
+          "rate": 0.7234687689508793,
+          "ci_low": 0.7013794613525786,
+          "ci_high": 0.7445192865976182
+        }
+      ],
+      "baseline_sha": null
+    },
+    {
+      "agent": "remediation-sug",
+      "verdict": "promote",
+      "reason": "variant 812a99ee beats ad2b6e09 by +7.0pp at p=0.001 (n=1633 vs 626)",
+      "winner_sha": "812a99ee",
+      "runner_up_sha": "ad2b6e09",
+      "delta_pp": 6.961549824017032,
+      "p_value": 0.0007482965598717417,
+      "z_stat": 3.3712436079503405,
+      "groups": [
+        {
+          "agent": "remediation-sug",
+          "prompt_sha": "812a99ee",
+          "n": 1633,
+          "positives": 1238,
+          "rate": 0.7581139007960809,
+          "ci_low": 0.736753702590356,
+          "ci_high": 0.778262533556135
+        },
+        {
+          "agent": "remediation-sug",
+          "prompt_sha": "ad2b6e09",
+          "n": 626,
+          "positives": 431,
+          "rate": 0.6884984025559105,
+          "ci_low": 0.6511626301244952,
+          "ci_high": 0.7235347541067146
+        }
+      ],
+      "baseline_sha": null
+    },
+    {
+      "agent": "trace-reader",
+      "verdict": "hold",
+      "reason": "only one prompt variant has feedback -- A/B not running",
+      "winner_sha": "bb14c2c9",
+      "runner_up_sha": null,
+      "delta_pp": 0.0,
+      "p_value": 1.0,
+      "z_stat": 0.0,
+      "groups": [
+        {
+          "agent": "trace-reader",
+          "prompt_sha": "bb14c2c9",
+          "n": 2259,
+          "positives": 1669,
+          "rate": 0.7388224878264719,
+          "ci_low": 0.7203129860357235,
+          "ci_high": 0.7565210972690911
+        }
+      ],
+      "baseline_sha": null
+    }
+  ]
+}

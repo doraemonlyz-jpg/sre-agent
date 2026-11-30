@@ -1,0 +1,33 @@
+{
+  "incident_id": "c64b8faf4e",
+  "records": [
+    {
+      "id": "fb-624d4946a1",
+      "ts": 1796037817.7694738,
+      "verdict": "thumbs_up",
+      "submitter": "oncall-eve",
+      "rating": 4,
+      "correct_root_cause": null,
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "Leak in v{ver} of the request-context middleware",
+      "agent_confidence": 0.6,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "9a4e2b73",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796037817.7695336,
+  "alert": {
+    "service": "payments-gateway",
+    "severity": "SEV-2",
+    "description": "memory usage 92% on inventory-sync -- OOM kill predicted in 5m",
+    "started_at": "2026-11-25T22:17:23.761267+00:00"
+  }
+}
