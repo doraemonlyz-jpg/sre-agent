@@ -1,0 +1,33 @@
+{
+  "incident_id": "3c6fd34143",
+  "records": [
+    {
+      "id": "fb-496c11509d",
+      "ts": 1796151614.66544,
+      "verdict": "correct",
+      "submitter": "oncall-alice",
+      "rating": 4,
+      "correct_root_cause": null,
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "Leak in v{ver} of the request-context middleware",
+      "agent_confidence": 0.66,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "9a4e2b73",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796151614.6655264,
+  "alert": {
+    "service": "session-store",
+    "severity": "SEV-4",
+    "description": "memory usage 90% on rate-limiter-edge -- OOM kill predicted in 8m",
+    "started_at": "2026-11-30T08:05:59.195393+00:00"
+  }
+}
