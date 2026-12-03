@@ -1,0 +1,35 @@
+{
+  "incident_id": "ce1122da7f",
+  "records": [
+    {
+      "id": "fb-b9415885b9",
+      "ts": 1796256767.6285741,
+      "verdict": "incorrect",
+      "submitter": "oncall-dave",
+      "rating": null,
+      "correct_root_cause": "shared-tenant noisy-neighbor: kafka topic for cdn-router was filling our partition",
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "no actionable signal found",
+      "agent_confidence": null,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": [
+        "false-positive"
+      ]
+    }
+  ],
+  "updated_at": 1796256767.6286156,
+  "alert": {
+    "service": "search-suggest",
+    "severity": "SEV-4",
+    "description": "noisy probe alert: p99 511ms briefly, recovered in 20s",
+    "started_at": "2026-11-28T00:31:40.998708+00:00"
+  }
+}
