@@ -1,0 +1,33 @@
+{
+  "incident_id": "085f477ae6",
+  "records": [
+    {
+      "id": "fb-5a7bad5178",
+      "ts": 1796353264.8881161,
+      "verdict": "thumbs_up",
+      "submitter": "oncall-eve",
+      "rating": 5,
+      "correct_root_cause": null,
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "Redis connection pool exhaustion under load",
+      "agent_confidence": 0.71,
+      "prompt_shas_seen": {
+        "log-detective": "31d7af44",
+        "metrics-analyst": "6ec88011",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "812a99ee"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796353264.8881614,
+  "alert": {
+    "service": "notification-fanout",
+    "severity": "SEV-2",
+    "description": "p99 latency 1948ms spiking on /checkout, error rate 5%",
+    "started_at": "2026-12-01T13:20:10.059165+00:00"
+  }
+}

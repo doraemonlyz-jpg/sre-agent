@@ -1,0 +1,35 @@
+{
+  "incident_id": "4cc946da71",
+  "records": [
+    {
+      "id": "fb-547d2880c4",
+      "ts": 1796353265.0061808,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-carol",
+      "rating": 4,
+      "correct_root_cause": "actually a downstream notification-fanout timeout, not search-suggest",
+      "correct_remediation": "page the checkout-api oncall; the real ownership is downstream",
+      "free_text": null,
+      "agent_root_cause": "no actionable signal found",
+      "agent_confidence": null,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "6ec88011",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": [
+        "false-positive"
+      ]
+    }
+  ],
+  "updated_at": 1796353265.006222,
+  "alert": {
+    "service": "search-suggest",
+    "severity": "SEV-3",
+    "description": "noisy probe alert: p99 333ms briefly, recovered in 19s",
+    "started_at": "2026-12-03T19:12:11.913292+00:00"
+  }
+}
