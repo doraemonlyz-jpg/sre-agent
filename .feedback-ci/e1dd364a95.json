@@ -1,0 +1,33 @@
+{
+  "incident_id": "e1dd364a95",
+  "records": [
+    {
+      "id": "fb-1ed077e6a0",
+      "ts": 1796562436.2631764,
+      "verdict": "thumbs_up",
+      "submitter": "oncall-dave",
+      "rating": null,
+      "correct_root_cause": null,
+      "correct_remediation": null,
+      "free_text": null,
+      "agent_root_cause": "Leak in v{ver} of the request-context middleware",
+      "agent_confidence": 0.79,
+      "prompt_shas_seen": {
+        "log-detective": "09c3b1aa",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": []
+    }
+  ],
+  "updated_at": 1796562436.2632606,
+  "alert": {
+    "service": "payments-gateway",
+    "severity": "SEV-4",
+    "description": "memory usage 85% on price-cache -- OOM kill predicted in 9m",
+    "started_at": "2026-12-02T18:09:06.390136+00:00"
+  }
+}
