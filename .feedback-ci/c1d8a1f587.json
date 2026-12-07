@@ -1,0 +1,35 @@
+{
+  "incident_id": "c1d8a1f587",
+  "records": [
+    {
+      "id": "fb-c0b5169f17",
+      "ts": 1796642244.0666492,
+      "verdict": "thumbs_down",
+      "submitter": "oncall-bob",
+      "rating": 5,
+      "correct_root_cause": "shared-tenant noisy-neighbor: kafka topic for recommend-feed was filling our partition",
+      "correct_remediation": "increase video-encoder concurrency limit to 2x and re-rate-limit upstream",
+      "free_text": null,
+      "agent_root_cause": null,
+      "agent_confidence": null,
+      "prompt_shas_seen": {
+        "log-detective": "31d7af44",
+        "metrics-analyst": "7f2d4e10",
+        "trace-reader": "bb14c2c9",
+        "deploy-historian": "c4d3c986",
+        "hypothesis-gen": "0c8f14d5",
+        "remediation-sug": "ad2b6e09"
+      },
+      "tags": [
+        "false-positive"
+      ]
+    }
+  ],
+  "updated_at": 1796642244.0667384,
+  "alert": {
+    "service": "video-encoder",
+    "severity": "SEV-2",
+    "description": "noisy probe alert: p99 764ms briefly, recovered in 23s",
+    "started_at": "2026-12-03T15:33:01.502304+00:00"
+  }
+}
